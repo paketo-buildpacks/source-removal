@@ -1,6 +1,6 @@
 module github.com/paketo-buildpacks/source-removal
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/onsi/gomega v1.41.0
